@@ -12,4 +12,3 @@
 
 ### Core Stack
 * **Protocol:** QUIC, WebTransport, MoQT (Media over QUIC Transport)
-* **Media:** WebCodecs, LOC / CMAF
